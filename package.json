@@ -1,0 +1,20 @@
+{
+  "name": "computer-parts-ecommerce",
+  "version": "1.0.0",
+  "description": "Full-stack e-commerce platform for computer parts",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=server\" \"npm run dev --workspace=client\"",
+    "build": "npm run build --workspace=server && npm run build --workspace=client",
+    "start": "npm start --workspace=server",
+    "server": "npm run dev --workspace=server",
+    "client": "npm run dev --workspace=client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "workspaces": [
+    "server",
+    "client"
+  ]
+}
